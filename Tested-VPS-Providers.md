@@ -1,8 +1,10 @@
 This list is inherited from [drizzt/vps2arch Wiki](https://gitlab.com/drizzt/vps2arch/-/wikis/Tested-VPS-Providers), intended to provide more up-to-date information and allow anyone to edit it.
 
----
+Please edit it directly if you have updated results.
 
-Sorted alphabetically. No affiliate links (and do not add it when editing).
+Sorted alphabetically, no affiliate links (and do not add it when editing).
+
+---
 
 VPS Provider          | Image                          | Status              | Note
 ----------------------|--------------------------------|---------------------|------
