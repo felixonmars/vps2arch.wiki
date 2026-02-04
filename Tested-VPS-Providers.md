@@ -2,7 +2,7 @@ This list is inherited from [drizzt/vps2arch Wiki](https://gitlab.com/drizzt/vps
 
 ---
 
-Sorted alphabetically.
+Sorted alphabetically. No affiliate links (and do not add it when editing).
 
 VPS Provider          | Image                          | Status              | Note
 ----------------------|--------------------------------|---------------------|------
@@ -19,7 +19,7 @@ VPS Provider          | Image                          | Status              | N
 [Azure]               | Ubuntu 14.04                   | Supported           | Reported in [drizzt/vps2arch#10](https://gitlab.com/drizzt/vps2arch/-/issues/10)
 [Azure]               | Ubuntu 18.04                   | Partially Supported | NC24 instance may lose GPUs, see [drizzt/vps2arch#54](https://gitlab.com/drizzt/vps2arch/-/issues/54) and [drizzt/vps2arch#56](https://gitlab.com/drizzt/vps2arch/-/issues/56)
 [BandwagonHost]       | Debian 9 (x86_64)              | Supported           |
-[C1V Hosting]         | ? (Last updated at 2024-6-22)  | Supported           | Reported in [drizzt/vps2arch#92](https://gitlab.com/drizzt/vps2arch/-/issues/92)
+[C1V Hosting]         | ? (last updated on 2024-6-22)  | Supported           | Reported in [drizzt/vps2arch#92](https://gitlab.com/drizzt/vps2arch/-/issues/92)
 [CheapVPS]            | Ubuntu 14.04 (x86_64)          | Supported           | Reported in [drizzt/vps2arch#4](https://gitlab.com/drizzt/vps2arch/-/issues/4)
 [ChenXunYun]          | Debian 8.2 (x86_64)            | Supported           | Reported in [drizzt/vps2arch#67](https://gitlab.com/drizzt/vps2arch/-/issues/67)
 [CloudAtCost]         | CentOS 6 (x86, x86_64)         | Supported           |
@@ -34,11 +34,11 @@ VPS Provider          | Image                          | Status              | N
 [Digital Ocean]       | Debian 8 (x86, x86_64)         | Supported           |
 [Digital Ocean]       | Ubuntu 14.04 (x86, x86_64)     | Partially Supported | Kernel can't be changed, use Debian 8 image instead
 [drServer]            | Ubuntu 16.04 (x86_64)          | Supported           | Needs `mkdir -p /boot/grub`, see [drizzt/vps2arch#61](https://gitlab.com/drizzt/vps2arch/-/issues/61)
-[Greenhost]           | ? (Last updated at 2019-10-2)  | Supported           | Requires some manual hassle to prevent undeletable directory, see [drizzt/vps2arch#68](https://gitlab.com/drizzt/vps2arch/-/issues/68)
-[Hetzner]             | ? (Last updated at 2020-10-23) | Partially Supported | Route lost on reboot, see [drizzt/vps2arch#72](https://gitlab.com/drizzt/vps2arch/-/issues/72)
-[HOST1PLUS]           | ? (Last updated at 2016-2-2)   | Supported           | Reported in [drizzt/vps2arch#8](https://gitlab.com/drizzt/vps2arch/-/issues/8)
+[Greenhost]           | ? (last updated on 2019-10-2)  | Supported           | Requires some manual hassle to prevent undeletable directory, see [drizzt/vps2arch#68](https://gitlab.com/drizzt/vps2arch/-/issues/68)
+[Hetzner]             | ? (last updated on 2020-10-23) | Partially Supported | Route lost on reboot, see [drizzt/vps2arch#72](https://gitlab.com/drizzt/vps2arch/-/issues/72)
+[HOST1PLUS]           | ? (last updated on 2016-2-2)   | Supported           | Reported in [drizzt/vps2arch#8](https://gitlab.com/drizzt/vps2arch/-/issues/8)
 [hostker]             | CentOS 7.2 (x86_64)            | Supported           | Reported in [drizzt/vps2arch#33](https://gitlab.com/drizzt/vps2arch/-/issues/33)
-[HostUS]              | ? (Last updated at 2016-10-29) | Not Supported       | Reported in [drizzt/vps2arch#23](https://gitlab.com/drizzt/vps2arch/-/issues/23)
+[HostUS]              | ? (last updated on 2016-10-29) | Not Supported       | Reported in [drizzt/vps2arch#23](https://gitlab.com/drizzt/vps2arch/-/issues/23)
 [IONOS]               | Debian ?                       | Supported           | Reported in [drizzt/vps2arch#83](https://gitlab.com/drizzt/vps2arch/-/issues/83)
 [Iron Hosting Centre] | Debian 9 (x86_64)              | Supported           | Reported in [drizzt/vps2arch#50](https://gitlab.com/drizzt/vps2arch/-/issues/50)
 [Kalanda]             | Debian 8 (x86_64)              | Supported           | Reported in [drizzt/vps2arch#31](https://gitlab.com/drizzt/vps2arch/-/issues/31)
@@ -55,7 +55,7 @@ VPS Provider          | Image                          | Status              | N
 [PQ.Hosting]          | Debian 9 (x86_64)              | Supported           | Reported in [drizzt/vps2arch#79](https://gitlab.com/drizzt/vps2arch/-/issues/79)
 [Scaleway]            | Ubuntu 16.04 (x86_64)          | Supported           | [See instructions on drizzt/vps2arch](https://gitlab.com/drizzt/vps2arch/-/wikis/How-to-use-on-Scaleway)
 [ServaRica]           | Debian 12                      | Not Supported       | Reported in [drizzt/vps2arch#93](https://gitlab.com/drizzt/vps2arch/-/issues/93)
-[Shock Hosting]       | ? (Last updated at 2024-3-14)  | Supported           | Reported in [drizzt/vps2arch#90](https://gitlab.com/drizzt/vps2arch/-/issues/90)
+[Shock Hosting]       | ? (last updated on 2024-3-14)  | Supported           | Reported in [drizzt/vps2arch#90](https://gitlab.com/drizzt/vps2arch/-/issues/90)
 [SwissNode]           | Debian 8                       | Partially Supported | IPv6 may not work. Reported in [drizzt/vps2arch#25](https://gitlab.com/drizzt/vps2arch/-/issues/25)
 [Tencent Cloud]       | CentOS 6.9 (x86_64)            | Supported           | Reported in [drizzt/vps2arch#46](https://gitlab.com/drizzt/vps2arch/-/issues/46)
 [Tencent Cloud]       | CentOS 7                       | Supported           | Reported in [drizzt/vps2arch#70 (comment)](https://gitlab.com/drizzt/vps2arch/-/issues/70#note_378925308)
@@ -64,14 +64,14 @@ VPS Provider          | Image                          | Status              | N
 [Tencent Cloud]       | Ubuntu 14.04.1 (x86_64)        | Not Supported       | Reported in [drizzt/vps2arch#59](https://gitlab.com/drizzt/vps2arch/-/issues/59)
 [Tiktalik]            | Debian 8                       | Supported           | Reported in [drizzt/vps2arch#49](https://gitlab.com/drizzt/vps2arch/-/issues/49)
 [Time4VPS]            | Ubuntu 16.04                   | Supported           | Reported in [drizzt/vps2arch#39](https://gitlab.com/drizzt/vps2arch/-/issues/39)
-[Ungine Cloud]        | ? (Last updated at 2023-1-29)  | Supported           | Reported in [drizzt/vps2arch#85](https://gitlab.com/drizzt/vps2arch/-/issues/85)
+[Ungine Cloud]        | ? (last updated on 2023-1-29)  | Supported           | Reported in [drizzt/vps2arch#85](https://gitlab.com/drizzt/vps2arch/-/issues/85)
 [VirMach]             | CentOS 7.1503.01 (x86_64)      | Supported           | Reported in [drizzt/vps2arch#38](https://gitlab.com/drizzt/vps2arch/-/issues/38)
 [VPSCheap]            | Debian ?                       | Supported           | Reported in [drizzt/vps2arch#63](https://gitlab.com/drizzt/vps2arch/-/issues/63)
 [Vscale]              | Debian 8                       | Supported           | Reported in [drizzt/vps2arch#6](https://gitlab.com/drizzt/vps2arch/-/issues/6)
 [Vultr]               | Ubuntu 17.04 (x86_64)          | Not supported       | Completely breaks VPS, can't access basic Linux commands
 [Wable]               | Debian 7                       | Supported           | Reported in [drizzt/vps2arch#5](https://gitlab.com/drizzt/vps2arch/-/issues/5)
 [WEDOS]               | Ubuntu 14.04 (x86_64)          | Supported           | Reported in [drizzt/vps2arch#15](https://gitlab.com/drizzt/vps2arch/-/issues/15)
-[Wholesale]           | ? (Last updated at 2016-4-19)  | Supported           | See comments in [drizzt/vps2arch#12](https://gitlab.com/drizzt/vps2arch/-/issues/12)
+[Wholesale]           | ? (last updated on 2016-4-19)  | Supported           | See comments in [drizzt/vps2arch#12](https://gitlab.com/drizzt/vps2arch/-/issues/12)
 [Wholesale]           | CentOS 7                       | Supported           | See comments in [drizzt/vps2arch#34](https://gitlab.com/drizzt/vps2arch/-/issues/34)
 
 [Afterburst]: http://afterburst.com/
